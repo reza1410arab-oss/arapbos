@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARAP Generator Password</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background -->
+    <div class="background">
+
+        <div class="fog"></div>
+
+        <div class="wave wave1"></div>
+        <div class="wave wave2"></div>
+        <div class="wave wave3"></div>
+
+        <div class="aurora aurora1"></div>
+        <div class="aurora aurora2"></div>
+        <div class="aurora aurora3"></div>
+
+        <div class="glow glow1"></div>
+        <div class="glow glow2"></div>
+
+        <div id="particles"></div>
+
+        <div id="flash"></div>
+
+    </div>
+
+    <!-- Card -->
+    <div class="container">
+
+        <h1>⚡ SIANTAR PRIDE ⚡</h1>
+
+        <p>ARAP FROM CAMBODIA</p>
+
+        <label for="username">Username</label>
+        <input
+            type="text"
+            id="username"
+            placeholder="Masukkan Username"
+            autocomplete="off"
+        >
+
+        <button id="generateBtn">
+            Generate Password
+        </button>
+
+        <label for="outputUsername">Username Hasil</label>
+        <input
+            type="text"
+            id="outputUsername"
+            readonly
+        >
+
+        <label for="outputPassword">Password Hasil</label>
+        <input
+            type="text"
+            id="outputPassword"
+            readonly
+        >
+
+        <button id="copyBtn">
+            Salin Semua Output
+        </button>
+
+        <p class="footerText">
+            ⚡ PINTAR DI KAMBOJA ⚡
+        </p>
+
+        <p id="status"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
